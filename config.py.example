@@ -1,23 +1,2 @@
-# Copie este arquivo para config.py e preencha com suas credenciais
 
-# Slack Bot Credentials
-# Obtenha em: https://api.slack.com/apps
-SLACK_BOT_TOKEN = "xoxb-seu-bot-token-aqui"
-SLACK_APP_TOKEN = "xapp-seu-app-token-aqui"
-
-# Email API Configuration
-# Configuração para usar a API REST de envio de email
-EMAIL_API_BASE_URL = "https://notifications-api.portalbeneficiocerto.com.br"
-EMAIL_API_USERNAME = "seu-username-aqui"  # Username para autenticação na API
-EMAIL_API_PASSWORD = "sua-senha-aqui"  # Senha para autenticação na API
-
-# Configurações do email
-EMAIL_FROM = "seu-email@exemplo.com"  # Email de origem
-EMAIL_FROM_NAME = "Seu Nome"  # Nome do remetente
-EMAIL_TO = "destinatario@exemplo.com"  # Email de destino
-EMAIL_TO_NAME = "Nome do Destinatário"  # Nome do destinatário
-
-# Google Gemini API Configuration
-# Obtenha em: https://makersuite.google.com/app/apikey
-GEMINI_API_KEY = "AIzaSyBBr_CtzEfTUc2TAmNbmwrKOdfM20f6pgg"
 
